@@ -10,22 +10,26 @@
     >
       <!-- Modal content -->
       <div
-        class="flex flex-col rounded-2xl h-1/2 xl:w-1/2 text-gray-950 w-screen xl:h-max bg-white border-2 border-red-300 xl:rounded-3xl py-4 shadow"
+        class="flex flex-col rounded-2xl h-[55%] xl:w-1/2 text-gray-950 w-screen xl:h-max bg-white border-2 border-red-300 xl:rounded-3xl py-4 shadow"
         data-aos="zoom-in"
         data-aos-duration="1000"
         data-aos-easing="ease-in-out-back"
       >
         <!-- Modal body -->
-        <div class="p-8 pb-0 space-y-4 relative text-center font-medium">Thank you for accepting my invitation! I'm looking forward to a magical Valentine's Day together, See ya! ❤️</div>
-        <div class="flex items-center justify-center -translate-y-10">
-          <lottie-player
-            src="https://lottie.host/04f1ced4-91d9-4885-860a-44a6e0d739b3/fuz6vpM3rF.json"
+        <div class="p-8 pb-0 space-y-4 relative text-center font-medium">
+          Last minute Christmas surprise! hahaha I think I'm not late? this is still considered valid since it's still christmas eve! Hope you like it! e deduct lang nis akong card cause I can't get
+          the watsons gift card HAHAHHAHA MERRY CHRISTMAS KIMLY!!!!
+        </div>
+        <div class="flex items-center justify-center">
+          <!-- <lottie-player
+            src="https://lottie.host/6056ad7d-74e3-42e1-b3ab-d4056d97a300/or87FzmBm4.json"
             background="None"
             speed=".4"
             style="width: 15rem; height: 15rem"
             autoplay
             mode="normal"
-          ></lottie-player>
+          ></lottie-player> -->
+          <img src="/watss.jpg" class="w-32 mt-4 mb-6" />
         </div>
       </div>
     </div>
@@ -37,13 +41,13 @@
       data-aos-duration="1000"
       data-aos-delay="1000"
     >
-      Happy <br />
-      &nbsp &nbsp Valentines
+      Merry <br />
+      &nbsp &nbsp Christmas!
     </div>
     <div class="w-full h-1/2 overflow-hidden">
       <div class="h-full flex items-center justify-center envelope">
         <lottie-player
-          src="https://lottie.host/c543b233-438c-43f6-80af-d16d03c400ef/ElMV8rpxCz.json"
+          src="https://lottie.host/6056ad7d-74e3-42e1-b3ab-d4056d97a300/or87FzmBm4.json"
           background="None"
           speed="1"
           style="width: 20rem; height: 20rem"
@@ -53,7 +57,7 @@
       </div>
     </div>
     <button @click="showModal = true" class="py-4 px-8 rounded-xl bg-red-300 text-white" data-aos="fade-up" data-aos-easing="ease-out-back" data-aos-duration="1000" data-aos-delay="1000">
-      Accept Invitation
+      Open Gift
     </button>
     <div
       class="absolute top-1/4 left-1/5 -translate-x-1/4 -translate-y-1/4 bg-white bg-opacity-75 tracking-wider w-4/5 h-max rounded-xl text-gray-950 text-xs font-semibold text-center opacity-50 font-poppins p-8 overflow-hidden"
@@ -61,12 +65,11 @@
       data-aos-duration="1500"
       data-aos-delay="1500"
     >
-      I would like to extend a heartfelt invitation to you for this upcoming Valentine's Day. Let's celebrate love and companionship in each other's company. Join me for a delightful evening filled
-      with warmth, laughter, and cherished moments. I can't wait to share this special day with you.
+      Merry Christmas Kimly! Thank you for being part of my life. Wishing you joy, love, and endless happiness this holiday season!
     </div>
 
     <div class="absolute top-[22%] left-3/4 -translate-x-1/2 -translate-y-1/2 text-gray-950 overflow-hidden cupid">
-      <lottie-player
+      <!-- <lottie-player
         src="https://lottie.host/38ecf9ba-bade-4703-ac39-1dc17f5da18d/KfYg8EscZe.json"
         background="None"
         speed="1"
@@ -74,7 +77,9 @@
         autoplay
         mode="normal"
         loop
-      ></lottie-player>
+      ></lottie-player> -->
+
+      <img src="/kim.png" class="w-32" />
     </div>
   </div>
 </template>
