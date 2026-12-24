@@ -1,5 +1,5 @@
 <template>
-  <div class="w-screen h-screen overflow-y-none bg-red-50 flex flex-col items-center justify-center font-poppins">
+  <div class="w-screen h-screen overflow-y-none bg-red-500 flex flex-col items-center justify-center font-poppins">
     <!-- MAO NI ANG PARENT MODAL -->
     <div
       v-if="showModal"
@@ -10,7 +10,7 @@
     >
       <!-- Modal content -->
       <div
-        class="flex flex-col rounded-2xl h-max xl:w-1/2 text-gray-950 w-screen xl:h-max bg-white border-2 border-red-300 xl:rounded-3xl py-4 shadow"
+        class="flex flex-col rounded-2xl h-max xl:w-1/2 text-gray-950 w-screen xl:h-max bg-white border-2 border-red-500 xl:rounded-3xl py-4 shadow"
         data-aos="zoom-in"
         data-aos-duration="1000"
         data-aos-easing="ease-in-out-back"
@@ -29,13 +29,13 @@
             autoplay
             mode="normal"
           ></lottie-player> -->
-          <img src="/watss.jpg" class="w-32 mt-4 mb-6" />
+          <img src="/watss.jpg" class="w-32 mt-4 mb-6 rounded-xl" />
         </div>
       </div>
     </div>
 
     <div
-      class="text-red-300 h-40 p-8 pt-0 flex items-start justify-start w-full text-3xl font-black overflow-hidden"
+      class="text-white h-40 p-8 pt-0 flex items-start justify-start w-full text-3xl font-black overflow-hidden"
       data-aos="zoom-out"
       data-aos-easing="ease-out-back"
       data-aos-duration="1000"
@@ -45,7 +45,7 @@
       &nbsp &nbsp Christmas!
     </div>
     <div class="w-full h-1/2 overflow-hidden">
-      <div class="h-full flex items-center justify-center envelope">
+      <div class="h-full flex items-center justify-center envelope" @click="showModal = true">
         <lottie-player
           src="https://lottie.host/6056ad7d-74e3-42e1-b3ab-d4056d97a300/or87FzmBm4.json"
           background="None"
@@ -56,7 +56,8 @@
         ></lottie-player>
       </div>
     </div>
-    <button @click="showModal = true" class="py-4 px-8 rounded-xl bg-red-300 text-white">Open Gift</button>
+    <div class="font-poppins italic text-white">*Click the <strong>GIFT</strong> to open!</div>
+    <!-- <button @click="showModal = true" class="py-4 px-8 rounded-xl bg-red-300 text-white">Open Gift</button> -->
     <div
       class="absolute top-1/4 left-1/5 -translate-x-1/4 -translate-y-1/4 bg-white bg-opacity-75 tracking-wider w-4/5 h-max rounded-xl text-gray-950 text-xs font-semibold text-center opacity-50 font-poppins p-8 overflow-hidden"
       data-aos="fade-up"
