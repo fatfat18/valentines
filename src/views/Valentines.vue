@@ -10,7 +10,7 @@
     >
       <!-- Modal content -->
       <div
-        class="flex flex-col rounded-2xl h-[55%] xl:w-1/2 text-gray-950 w-screen xl:h-max bg-white border-2 border-red-300 xl:rounded-3xl py-4 shadow"
+        class="flex flex-col rounded-2xl h-max xl:w-1/2 text-gray-950 w-screen xl:h-max bg-white border-2 border-red-300 xl:rounded-3xl py-4 shadow"
         data-aos="zoom-in"
         data-aos-duration="1000"
         data-aos-easing="ease-in-out-back"
@@ -56,9 +56,7 @@
         ></lottie-player>
       </div>
     </div>
-    <button @click="showModal = true" class="py-4 px-8 rounded-xl bg-red-300 text-white" data-aos="fade-up" data-aos-easing="ease-out-back" data-aos-duration="1000" data-aos-delay="1000">
-      Open Gift
-    </button>
+    <button @click="showModal = true" class="py-4 px-8 rounded-xl bg-red-300 text-white">Open Gift</button>
     <div
       class="absolute top-1/4 left-1/5 -translate-x-1/4 -translate-y-1/4 bg-white bg-opacity-75 tracking-wider w-4/5 h-max rounded-xl text-gray-950 text-xs font-semibold text-center opacity-50 font-poppins p-8 overflow-hidden"
       data-aos="fade-up"
